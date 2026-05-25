@@ -1,0 +1,27 @@
+﻿python : Traceback (most recent call last):
+At line:1 char:1
++ python "C:\Users\Admin\.gemini\antigravity\
+skills\ui-ux-pro-max\scrip ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified:  
+   (Traceback (most recent call last)::Stri  
+  ng) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandE 
+   rror
+ 
+  File "C:\Users\Admin\.gemini\antigravity\sk
+ills\ui-ux-pro-max\scripts\search.py", line 
+60, in <module>
+    print(result)
+  File "C:\Program Files\WindowsApps\PythonSo
+ftwareFoundation.Python.3.12_3.12.2800.0_x64_
+_qbz5n2kfra8p0\Lib\encodings\cp1252.py", 
+line 19, in encode
+    return codecs.charmap_encode(input,self.e
+rrors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't 
+encode character '\u26a1' in position 825: 
+character maps to <undefined>

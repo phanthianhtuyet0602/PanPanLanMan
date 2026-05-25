@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>du-an-cua-tuyet</title>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+  <script>
+    setTimeout(() => {
+      console.log('--- LOCAL STORAGE DUMP ---')
+      for (let i = 0; i < localStorage.length; i++) {
+        const key = localStorage.key(i)
+        if (key.includes('tuyet')) {
+          console.log(key, ':', localStorage.getItem(key))
+        }
+      }
+    }, 2000)
+  </script>
+</body>
+
+</html>
